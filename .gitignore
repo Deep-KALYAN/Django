@@ -1,0 +1,5 @@
+# Django
+
+# Frontend (React) specific
+frontend/node_modules/
+venv/
